@@ -6,7 +6,7 @@ public class Main {
 
         Bus bus1 = new Bus("10", 50, "Зеленый");
         Bus bus2 = new Bus("32", 40, "Синий");
-        Bus bus3 = new Bus("10", 60, "Красный"); // Еще один автобус 10 маршрута
+        Bus bus3 = new Bus("10", 60, "Красный");`
 
         Commuter student = new Commuter("Алихан", 500.0);
 
